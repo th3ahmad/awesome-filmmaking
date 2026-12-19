@@ -43,6 +43,8 @@ _Paid:_
 
  * [FrameCoach](https://framecoach.io) - Real-time camera coaching app for filmmakers — coaches you through camera settings, composition, and shot choices on set.
 
+- [LensMath](https://speedboostercalculator.com) - Free calculator for speed booster and focal reducer math on set — effective aperture, crop factor, and mount compatibility across sensor formats.
+
 ## Royalty-free music
 
 _Free:_
